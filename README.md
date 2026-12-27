@@ -1,6 +1,6 @@
 # Damage-to-material chain: code, checkpoints and results
 
-Code and data for the paper "[title]" (anonymised for review). The repository holds an open chain that
+Code and data for the paper "[AI-Driven Framework for Estimating Debris and Recoverable Construction Materials from Post-Disaster Building Damage]" (anonymised for review). The repository holds an open chain that
 turns building damage probabilities from pre/post-disaster satellite images into debris mass and
 recoverable construction material (concrete, brick, steel, timber, other), with Monte Carlo
 uncertainty, and applies it to a part of Rafah, Gaza.
@@ -48,8 +48,8 @@ The ground-level photographs used in the material test are third-party and not i
 | One-at-a-time sensitivity | `results/rafah/rafah_sensitivity.csv` |
 | Chain ablation | `results/rafah/rafah_ablation.csv` |
 | Ground-photo test (Appendix A) | `results/rafah/seed*_*/stage3_ground_photo_areas.csv` |
-| Material detector evaluation | [fill: folder] |
-| Question-answering evaluation | `results/qa/` |
+| Material detector evaluation | `results/material_detection_validation`|
+| Question-answering evaluation | `qa/results` |
 
 ## 6. Reproducing the Rafah runs
 1. Place the tile pairs (`row<r>_col<c>_pre_partL.png`, `..._post_...`) in a folder; they are not included.
