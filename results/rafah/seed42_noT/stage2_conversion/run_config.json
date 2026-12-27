@@ -1,0 +1,43 @@
+{
+  "chain_version": "1.0",
+  "pipeline_version": "2.2",
+  "args": {
+    "gsd": 0.3833,
+    "target_gsd": 0.93,
+    "image_folder": "C:\\Users\\bolaky\\PycharmProjects\\Rebuild\\xView2_Project\\rafah_new",
+    "out_dir": ".\\RAFAH\\seed42_noT",
+    "model": ".\\res34_ordinal_cutmix_sampler_FIXED_seed42.pth",
+    "loc_model": "C:\\Users\\bolaky\\PycharmProjects\\Rebuild\\xView2_Project\\weights\\res34_loc_0_1_best",
+    "project_root": "C:\\Users\\bolaky\\PycharmProjects\\Rebuild",
+    "tile": 512,
+    "legacy_resize": false,
+    "loc_threshold": 0.5,
+    "damage_mode": "soft",
+    "gf_mode": "source",
+    "temperature": 1.0,
+    "structure_types": false,
+    "floors": null,
+    "n_mc": 1000,
+    "seed": 42,
+    "gsd_uncertainty": 0.033,
+    "tiles_csv": null,
+    "save_debug": false,
+    "split_min_dist_m": 5.8,
+    "split_peak_m": 1.45,
+    "min_building_m2": 1.7,
+    "resplit_area_m2": 2520.0,
+    "resplit_dist_m": 2.9
+  },
+  "extra_args": {
+    "ground_photos": "C:\\Users\\bolaky\\PycharmProjects\\Rebuild\\rafah _ material",
+    "material_model": "C:\\Users\\bolaky\\PycharmProjects\\Rebuild\\runs\\seg_train_aug4\\yolov8l_aug_seed123\\weights\\best.pt",
+    "yolo_conf": 0.25,
+    "yolo_imgsz": null,
+    "n_boot": 2000,
+    "pre_date": "05/2022",
+    "post_date": "05/2024",
+    "reference_t": 6503788,
+    "reference_area_km2": null
+  }
+}
+

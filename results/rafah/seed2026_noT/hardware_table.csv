@@ -1,0 +1,2 @@
+python,os,cpu,numpy,opencv,device,torch,gpu,ultralytics
+3.12.5,Windows-11-10.0.26200-SP0,"Intel64 Family 6 Model 141 Stepping 1, GenuineIntel",2.4.4,4.13.0,cuda,2.5.1+cu121,NVIDIA GeForce RTX 3050 Laptop GPU,8.3.212

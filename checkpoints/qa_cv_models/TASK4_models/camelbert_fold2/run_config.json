@@ -1,0 +1,23 @@
+{
+  "args": {
+    "train": "TASK4_folds\\fold2_train.json",
+    "out_dir": "TASK4_models\\camelbert_fold2",
+    "seed": 102,
+    "base_model": "CAMeL-Lab/bert-base-arabic-camelbert-msa",
+    "lr": 3e-05,
+    "epochs": 4,
+    "batch": 4,
+    "weight_decay": 0.01,
+    "max_len": 384
+  },
+  "train_rows": 323,
+  "answers_not_located": 0,
+  "train_file_sha256": "2d931032cdba258e5c35a68ea6e349b1695929419fe4a5cab0561ea8cdd4e7ea",
+  "seconds": 64.4,
+  "date": "2026-11-09 05:51:50",
+  "torch": "2.5.1+cu121",
+  "transformers": "4.57.1",
+  "cuda": true,
+  "python": "3.12.5"
+}
+

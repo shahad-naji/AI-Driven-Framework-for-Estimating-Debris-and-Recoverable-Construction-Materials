@@ -1,0 +1,10 @@
+point,latitude_deg_N,longitude_deg_E,dms
+north,31.305558,34.245344,31°18′20.01″N 34°14′43.24″E
+south,31.289114,34.240006,31°17′20.81″N 34°14′24.02″E
+west (smaller longitude),31.304556,34.233256,31°18′16.40″N 34°13′59.72″E
+east (larger longitude),31.291017,34.251044,31°17′27.66″N 34°15′03.76″E
+
+# area_quadrilateral_km2,1.9
+# area_bounding_box_km2,3.1
+# area_sum_of_30_tiles_km2,4.62
+# note,tiles are not georeferenced; overlap between neighbouring screenshots was not checked; the tile area sum exceeds the area enclosed by the four points

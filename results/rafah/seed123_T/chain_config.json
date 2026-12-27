@@ -1,0 +1,102 @@
+{
+  "chain_version": "1.0",
+  "args": {
+    "gsd": 0.3833,
+    "target_gsd": 0.93,
+    "image_folder": "C:\\Users\\bolaky\\PycharmProjects\\Rebuild\\xView2_Project\\rafah_new",
+    "out_dir": ".\\RAFAH\\seed123_T",
+    "model": ".\\res34_ordinal_cutmix_sampler_FIXED_seed123.pth",
+    "loc_model": "C:\\Users\\bolaky\\PycharmProjects\\Rebuild\\xView2_Project\\weights\\res34_loc_0_1_best",
+    "project_root": "C:\\Users\\bolaky\\PycharmProjects\\Rebuild",
+    "tile": 512,
+    "legacy_resize": false,
+    "loc_threshold": 0.5,
+    "damage_mode": "soft",
+    "gf_mode": "source",
+    "temperature": 2.26,
+    "structure_types": false,
+    "floors": null,
+    "n_mc": 1000,
+    "seed": 42,
+    "gsd_uncertainty": 0.033,
+    "tiles_csv": null,
+    "save_debug": false,
+    "split_min_dist_m": 5.8,
+    "split_peak_m": 1.45,
+    "min_building_m2": 1.7,
+    "resplit_area_m2": 2520.0,
+    "resplit_dist_m": 2.9
+  },
+  "extra": {
+    "ground_photos": "C:\\Users\\bolaky\\PycharmProjects\\Rebuild\\rafah _ material",
+    "material_model": "C:\\Users\\bolaky\\PycharmProjects\\Rebuild\\runs\\seg_train_aug4\\yolov8l_aug_seed123\\weights\\best.pt",
+    "yolo_conf": 0.25,
+    "yolo_imgsz": null,
+    "n_boot": 2000,
+    "pre_date": "05/2022",
+    "post_date": "05/2024",
+    "reference_t": 6503788,
+    "reference_area_km2": null
+  },
+  "seed": 42,
+  "yolo_to_material": {
+    "wood": "timber",
+    "metal": "steel",
+    "glass": "other",
+    "concrete": "concrete",
+    "brick": "brick",
+    "plastic": "other",
+    "foam": "other",
+    "general_w": "other",
+    "gypsum_board": "other",
+    "pipes": "other",
+    "stone": "other",
+    "tile": "brick"
+  },
+  "reference": {
+    "source": "UNOSAT / UNEP, Gaza Strip - Preliminary Debris Quantification",
+    "damage_assessment_date": "4 April 2025",
+    "published": "May 2025",
+    "tonnes": 6503788,
+    "method": "1 t of debris per built m2 of every damaged structure, unweighted; not field validated"
+  },
+  "timings_s": {
+    "model_loading_s": 5.972397327423096,
+    "stage1_damage_s": 6.527279853820801,
+    "stage2_conversion_s": 0.19344472885131836,
+    "stage3_materials_s": 4.4358344078063965,
+    "total_wall_clock_s": 17.930261373519897
+  },
+  "hardware": {
+    "python": "3.12.5",
+    "os": "Windows-11-10.0.26200-SP0",
+    "cpu": "Intel64 Family 6 Model 141 Stepping 1, GenuineIntel",
+    "numpy": "2.4.4",
+    "opencv": "4.13.0",
+    "device": "cuda",
+    "torch": "2.5.1+cu121",
+    "gpu": "NVIDIA GeForce RTX 3050 Laptop GPU",
+    "ultralytics": "8.3.212"
+  },
+  "stage1": {
+    "tile_pairs": 30,
+    "buildings": 815,
+    "buildings_touching_tile_edge": 148,
+    "footprint_m2_total": 275274.3177,
+    "covered_area_km2_if_no_overlap": 4.621668660019197,
+    "n_argmax_no-damage": 779,
+    "n_expected_no-damage": 527.8050873361728,
+    "n_argmax_minor-damage": 36,
+    "n_expected_minor-damage": 191.60578150789894,
+    "n_argmax_major-damage": 0,
+    "n_expected_major-damage": 64.80715797431097,
+    "n_argmax_destroyed": 0,
+    "n_expected_destroyed": 30.78197318161724
+  },
+  "stage3": {
+    "photos_total": 50,
+    "photos_with_detections": 33,
+    "detections_total": 118
+  }
+}
+

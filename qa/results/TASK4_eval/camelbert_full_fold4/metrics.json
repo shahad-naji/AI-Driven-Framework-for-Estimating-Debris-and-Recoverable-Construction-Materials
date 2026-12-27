@@ -1,0 +1,15 @@
+[
+  {
+    "system": "TASK4_models\\camelbert_fold4",
+    "n": 83,
+    "EM": 96.3855421686747,
+    "F1": 96.3855421686747
+  },
+  {
+    "system": "majority answer per question type (no model)",
+    "n": 83,
+    "EM": 13.253012048192772,
+    "F1": 22.664163146090853
+  }
+]
+

@@ -1,0 +1,15 @@
+[
+  {
+    "system": "MostafaAhmed98/MARBERTv2-finetuned-ar-tydiqa",
+    "n": 88,
+    "EM": 22.727272727272727,
+    "F1": 38.11614933156436
+  },
+  {
+    "system": "majority answer per question type (no model)",
+    "n": 88,
+    "EM": 19.318181818181817,
+    "F1": 27.956014944651304
+  }
+]
+

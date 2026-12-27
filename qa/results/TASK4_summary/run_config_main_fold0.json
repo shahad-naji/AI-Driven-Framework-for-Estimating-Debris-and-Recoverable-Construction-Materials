@@ -1,0 +1,23 @@
+{
+  "args": {
+    "train": "TASK4_folds\\fold0_train.json",
+    "out_dir": "TASK4_models\\main_fold0",
+    "seed": 100,
+    "base_model": "asafaya/bert-base-arabic",
+    "lr": 3e-05,
+    "epochs": 4,
+    "batch": 4,
+    "weight_decay": 0.01,
+    "max_len": 384
+  },
+  "train_rows": 349,
+  "answers_not_located": 1,
+  "train_file_sha256": "86dbbb5bfb4d8ea79fea4b5055377dade7d3afa3f93a1af2e480d90dc0ade635",
+  "seconds": 69.3,
+  "date": "2026-11-09 05:39:40",
+  "torch": "2.5.1+cu121",
+  "transformers": "4.57.1",
+  "cuda": true,
+  "python": "3.12.5"
+}
+

@@ -1,0 +1,5 @@
+Damage_Class,Buildings_argmax,Buildings_expected,Generated_t,Recovered_t,Landfill_t,Recovery_%
+no-damage,794,707.856,0.000,0.000,0.000,0.000
+minor-damage,13,76.792,28992.179,9856.582,19135.597,33.997
+major-damage,1,18.472,15009.894,8541.996,6467.898,56.909
+destroyed,7,11.880,7757.290,5836.470,1920.819,75.239

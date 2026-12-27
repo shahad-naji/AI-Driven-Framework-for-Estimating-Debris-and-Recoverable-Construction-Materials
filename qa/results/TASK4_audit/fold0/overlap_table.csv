@@ -1,0 +1,17 @@
+statistic,value
+test rows,80.0
+train rows,349.0
+distinct normalised test answers,56.0
+distinct normalised train answers,199.0
+answers verbatim in training (%),56.25
+answers contained in / containing a training answer (%),67.5
+questions with max similarity >= 0.80 (%),100.0
+questions with max similarity >= 0.95 (%),100.0
+question text identical to a training question (%),100.0
+question max-similarity: median,0.9999999999999996
+question max-similarity: p10,0.9999999999999983
+question max-similarity: p90,1.0000000000000013
+question+context max-similarity: median,0.7116857718111013
+question+context max-similarity: p10,0.6547566484726514
+question+context max-similarity: p90,0.8099680335343634
+question+context similarity >= 0.80 (%),11.25

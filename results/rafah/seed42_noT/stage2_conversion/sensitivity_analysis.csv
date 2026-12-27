@@ -1,0 +1,15 @@
+scenario,type,gen_minus_pct,gen_plus_pct,rec_minus_pct,rec_plus_pct,rec_range_pct
+ALT: hard argmax damage class instead of soft,alternative,,-95.70,,-95.06,95.06
+Pixel size (GSD),+/-20%,-36.00,44.00,-36.00,44.00,80.00
+Storeys,+/-20%,-20.00,20.00,-20.00,20.00,40.00
+RC total CDW rate,+/-20%,-20.00,20.00,-20.00,20.00,40.00
+Recovery: all fractions (cap 1),+/-20%,0.00,0.00,-20.00,18.85,38.85
+ALT: recovery convention of the old pipeline (falls with severity),alternative,,0.00,,-37.07,37.07
+ALT: old 15%-damaged-pixels rule,alternative,,21.76,,27.68,27.68
+"Recovery: minor and major, all materials (cap 1)",+/-20%,0.00,0.00,-8.18,8.17,16.35
+Recovery: destroyed concrete (cap 1),+/-20%,0.00,0.00,-8.03,7.08,15.11
+Generation factor: destroyed (cap 1),+/-20%,-9.25,0.00,-11.82,0.00,11.82
+Generation factor: major (cap 1),+/-20%,-5.06,5.06,-4.89,4.89,9.78
+Generation factor: minor (cap 1),+/-20%,-5.70,5.70,-3.29,3.29,6.58
+RC concrete share,+/-20%,-0.00,0.00,-2.13,2.13,4.26
+Recovery: destroyed steel (cap 1),+/-20%,0.00,0.00,-0.26,0.07,0.32

@@ -1,0 +1,17 @@
+{
+  "script": "train_fixed.py (ordinal + target CutMix + continuous sampler)",
+  "seed": 42,
+  "epochs": 10,
+  "lr": 0.0001,
+  "batch": 2,
+  "img_size": 512,
+  "cutmix_prob": 0.25,
+  "train_dir": "C:\\Users\\bolaky\\PycharmProjects\\Rebuild\\xView2_Project\\xBD\\train\\images",
+  "n_train_images": 2799,
+  "torch": "2.5.1+cu121",
+  "python": "3.12.5",
+  "device": "cuda",
+  "label_encoding": "mask-1 for mask>0 (0 none/bg, 1 minor, 2 major, 3 destroyed)",
+  "started": "2026-11-13 07:21:37"
+}
+

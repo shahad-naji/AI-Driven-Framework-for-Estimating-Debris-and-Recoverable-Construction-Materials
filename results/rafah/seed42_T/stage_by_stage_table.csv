@@ -1,0 +1,4 @@
+stage,input,output,runtime_s
+1 Damage (satellite),"30 pre/post tile pairs, 0.3833 m/px resampled to 0.93","815 buildings; argmax classes [809, 0, 2, 4]",19.135684490203857
+2 Conversion,"building areas, class probabilities, coefficients","generated 136116 t (MC median 112725, 90% 75007-159792); recoverable 80192 t (MC median 67473, 90% 43761-98661)",0.25003814697265625
+3 Materials (ground photos),50 ground photos,"material shares (area), recoverable by material under photo composition: 28210 t (MC median 22454)",5.053081274032593

@@ -1,0 +1,32 @@
+ASSUMPTIONS (generated automatically by phoenix_pipeline.py v2.2)
+Statuses per coefficient are in parameter_table.csv.
+
+A1 Scale. Screenshots are taken to be 0.3833 m per pixel (measured, same
+   altitude for all tiles). Images are processed at 0.93 m per pixel
+   (resampled to match xBD).
+A2 Footprints come from the localisation model, not from annotation polygons
+   (none exist for this region). Buildings smaller than 1.7 m2
+   and objects narrower than about 2.9 m are dropped.
+   148 buildings touch a tile edge and are partial.
+A3 Floor area = footprint x storeys by damage class, from Gaza-wide census
+   averages (Abdelnour & Roy 2025, Table 1), applied to this region.
+A4 Structure type: all buildings reinforced concrete (AbuHamed 2023: 78-88% of damaged Gaza buildings were concrete).
+A5 CDW rate: Malia 2010 Table 7 for residential demolition of concrete
+   buildings, 805-1,371 kg/m2 floor area; mode = midpoint, not published. The
+   source is European buildings; transfer to this region is the main limitation.
+A6 Debris generated = building waste x generation factor (0 / 0.30 / 0.75 /
+   1.00 for no damage / minor / major / destroyed). Mapping UNOSAT moderate and
+   severe to xBD minor and major is an assumption.
+A7 Recovery fractions: destroyed concrete 0.79-0.91 from Gaza data; every
+   other fraction is a declared assumption with a +/-0.15 band.
+A8 Damage: each building carries class probabilities (mean over its pixels),
+   rescaled with temperature T = 1 (fitted on held-out xBD
+   buildings, not on the study area; 1 = no scaling). Point estimate mode: soft.
+A9 Intervals: 1000 Monte Carlo runs (seed 42) sample one
+   parameter set per run for all buildings, plus pixel size
+   (+/-3.3%, assumed), storeys (+/-20%, assumed)
+   and each building's damage class. They do NOT include errors in the
+   localisation mask, domain shift of the classifier on screenshots, or
+   buildings missed by the model.
+A10 Scale: screenshots measured at 0.3833 m/px, resampled to 0.93 m/px. xBD native mean is 0.465 m/px; the damage models were trained on images squeezed 1024 -> 512, i.e. about 0.93 m/px. The localisation model at this scale is not validated.
+A11 Imagery dates and source: record them in the manuscript (pre/post dates).

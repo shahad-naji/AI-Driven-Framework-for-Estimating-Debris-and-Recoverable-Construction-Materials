@@ -1,0 +1,6 @@
+material,literature_share,photo_share_mean,photo_share_p05,photo_share_p95,recovered_t_literature_point,recovered_t_photo_point,recovered_t_literature_mc_median,recovered_t_photo_mc_median,recovered_t_photo_mc_p05,recovered_t_photo_mc_p95
+concrete,0.6012,0.0000,0.0000,0.0000,10706.3076,0.0000,7368.3351,0.0000,0.0000,0.0000
+brick,0.3088,0.0009,0.0000,0.0026,6339.4760,17.9488,4428.3146,16.1731,4.7965,39.9821
+steel,0.0172,0.0000,0.0000,0.0000,590.9743,0.0000,415.7336,0.0000,0.0000,0.0000
+timber,0.0316,0.0000,0.0000,0.0000,649.0013,0.0000,453.6128,0.0000,0.0000,0.0000
+other,0.0412,0.9991,0.9974,1.0000,423.2742,10263.1852,300.5383,7214.6781,3334.1218,14187.6077

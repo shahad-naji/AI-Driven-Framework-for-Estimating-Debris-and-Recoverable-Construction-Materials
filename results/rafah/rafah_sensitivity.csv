@@ -1,0 +1,6 @@
+scenario,rec_range_pct
+Pixel size (GSD),80.000
+RC total CDW rate,40.000
+Storeys,40.000
+Recovery: all fractions (cap 1),39.330
+"Recovery: minor and major, all materials (cap 1)",26.408

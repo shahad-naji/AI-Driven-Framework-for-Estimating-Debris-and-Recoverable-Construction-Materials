@@ -1,0 +1,15 @@
+[
+  {
+    "system": "TASK4_models\\main_fold3",
+    "n": 88,
+    "EM": 75.0,
+    "F1": 76.69306703397612
+  },
+  {
+    "system": "majority answer per question type (no model)",
+    "n": 88,
+    "EM": 14.772727272727273,
+    "F1": 14.772727272727273
+  }
+]
+
